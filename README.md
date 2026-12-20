@@ -61,7 +61,7 @@ The original folder was treated as evidence. Extraction and generated analysis f
 
  archive graph counts the root archive as an additional file occurrence. The independent member-level inspection counts **1,822 regular archive members**, consistent with the extracted payload and release manifest.
 
-**Tools:**  IDA MCP adapter with Hex-Rays available; 7-Zip 26.06; PowerShell `Get-FileHash`; analyst-written, non-executing Python collectors. The IDA engine's precise version was not independently established from the returned analysis metadata.
+**Tools:**  IDA  with Hex-Rays available; 7-Zip 26.06; PowerShell `Get-FileHash`; analyst-written, non-executing Python collectors. The IDA engine's precise version was not independently established from the returned analysis metadata.
 
 Analysis tools parse untrusted data and are not risk-free. Avoiding sample execution reduces exposure; it cannot guarantee that a host cannot be compromised.
 
